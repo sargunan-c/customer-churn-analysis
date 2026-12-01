@@ -1,0 +1,14 @@
+{
+  "raw_rows": 7043,
+  "raw_columns": 21,
+  "cleaned_rows": 7043,
+  "cleaned_columns": 26,
+  "exact_duplicates_found": 0,
+  "duplicate_customer_ids_found": 0,
+  "blank_total_charges_found": 11,
+  "blank_total_charges_with_zero_tenure": 11,
+  "missing_values_after_cleaning": 0,
+  "churn_yes_count": 1869,
+  "churn_no_count": 5174,
+  "overall_churn_rate_pct": 26.54
+}

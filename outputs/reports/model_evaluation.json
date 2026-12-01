@@ -1,0 +1,122 @@
+{
+  "split": {
+    "train_rows": 5634,
+    "test_rows": 1409,
+    "train_churn_rate_pct": 26.54,
+    "test_churn_rate_pct": 26.54
+  },
+  "majority_baseline": {
+    "model": "Majority Baseline (DummyClassifier)",
+    "accuracy": 0.7346,
+    "precision": 0.0,
+    "recall": 0.0,
+    "specificity": 1.0,
+    "f1_score": 0.0,
+    "roc_auc": 0.5,
+    "confusion_matrix": {
+      "tn": 1035,
+      "fp": 0,
+      "fn": 374,
+      "tp": 0
+    }
+  },
+  "logistic_regression": {
+    "model": "Logistic Regression (Default Threshold 0.5)",
+    "accuracy": 0.8062,
+    "precision": 0.6593,
+    "recall": 0.5588,
+    "specificity": 0.8957,
+    "f1_score": 0.6049,
+    "roc_auc": 0.8422,
+    "confusion_matrix": {
+      "tn": 927,
+      "fp": 108,
+      "fn": 165,
+      "tp": 209
+    }
+  },
+  "top_positive_drivers": [
+    {
+      "feature": "InternetService_Fiber optic",
+      "coefficient": 1.1807,
+      "odds_ratio": 3.2565
+    },
+    {
+      "feature": "TotalCharges",
+      "coefficient": 0.5278,
+      "odds_ratio": 1.6952
+    },
+    {
+      "feature": "PaymentMethod_Electronic check",
+      "coefficient": 0.3928,
+      "odds_ratio": 1.4811
+    },
+    {
+      "feature": "StreamingTV_Yes",
+      "coefficient": 0.3748,
+      "odds_ratio": 1.4547
+    },
+    {
+      "feature": "PaperlessBilling_Yes",
+      "coefficient": 0.3742,
+      "odds_ratio": 1.4539
+    },
+    {
+      "feature": "StreamingMovies_Yes",
+      "coefficient": 0.3732,
+      "odds_ratio": 1.4524
+    },
+    {
+      "feature": "MultipleLines_Yes",
+      "coefficient": 0.3616,
+      "odds_ratio": 1.4357
+    },
+    {
+      "feature": "SeniorCitizen_1",
+      "coefficient": 0.1479,
+      "odds_ratio": 1.1594
+    }
+  ],
+  "top_negative_drivers": [
+    {
+      "feature": "Contract_Two year",
+      "coefficient": -1.3138,
+      "odds_ratio": 0.2688
+    },
+    {
+      "feature": "tenure",
+      "coefficient": -1.2571,
+      "odds_ratio": 0.2845
+    },
+    {
+      "feature": "Contract_One year",
+      "coefficient": -0.6839,
+      "odds_ratio": 0.5047
+    },
+    {
+      "feature": "PhoneService_Yes",
+      "coefficient": -0.5207,
+      "odds_ratio": 0.5941
+    },
+    {
+      "feature": "MonthlyCharges",
+      "coefficient": -0.4665,
+      "odds_ratio": 0.6272
+    },
+    {
+      "feature": "OnlineSecurity_Yes",
+      "coefficient": -0.3491,
+      "odds_ratio": 0.7053
+    },
+    {
+      "feature": "TechSupport_Yes",
+      "coefficient": -0.2993,
+      "odds_ratio": 0.7414
+    },
+    {
+      "feature": "MultipleLines_No phone service",
+      "coefficient": -0.2693,
+      "odds_ratio": 0.7639
+    }
+  ]
+}

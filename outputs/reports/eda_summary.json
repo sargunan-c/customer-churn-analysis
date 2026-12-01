@@ -1,0 +1,45 @@
+{
+  "n_customers": 7043,
+  "overall_churn_rate_pct": 26.54,
+  "tenure_median_retained": 38.0,
+  "tenure_median_churned": 10.0,
+  "monthly_charges_mean_retained": 61.27,
+  "monthly_charges_mean_churned": 74.44,
+  "total_charges_mean_retained": 2549.91,
+  "total_charges_mean_churned": 1531.8,
+  "churn_by_contract_pct": {
+    "Month-to-month": 42.71,
+    "One year": 11.27,
+    "Two year": 2.83
+  },
+  "churn_by_internet_pct": {
+    "DSL": 18.96,
+    "Fiber optic": 41.89,
+    "No": 7.4
+  },
+  "churn_by_payment_pct": {
+    "Bank transfer (automatic)": 16.71,
+    "Credit card (automatic)": 15.24,
+    "Electronic check": 45.29,
+    "Mailed check": 19.11
+  },
+  "churn_by_tenure_group_pct": {
+    "0-12 Months": 47.44,
+    "13-24 Months": 28.71,
+    "25-48 Months": 20.39,
+    "49-72 Months": 9.51
+  },
+  "churn_by_senior_citizen_pct": {
+    "No": 23.61,
+    "Yes": 41.68
+  },
+  "churn_by_paperless_billing_pct": {
+    "No": 16.33,
+    "Yes": 33.57
+  },
+  "churn_by_online_security_pct": {
+    "No": 41.77,
+    "No internet service": 7.4,
+    "Yes": 14.61
+  }
+}

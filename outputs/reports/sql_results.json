@@ -1,0 +1,253 @@
+{
+  "01_overall_churn_and_kpis_q1": [
+    {
+      "total_customers": 7043,
+      "churned_customers": 1869,
+      "retained_customers": 5174,
+      "churn_rate_pct": 26.54,
+      "total_monthly_revenue": 456116.6,
+      "churned_monthly_revenue": 139130.85,
+      "pct_monthly_revenue_lost": 30.5,
+      "avg_tenure_months": 32.37,
+      "avg_tenure_churned": 17.98,
+      "avg_tenure_retained": 37.57
+    }
+  ],
+  "02_churn_by_contract_payment_charges_q1": [
+    {
+      "Contract": "Month-to-month",
+      "customer_count": 3875,
+      "churned_count": 1655,
+      "churn_rate_pct": 42.71,
+      "avg_monthly_charges": 66.4,
+      "monthly_revenue_lost": 120847.1
+    },
+    {
+      "Contract": "One year",
+      "customer_count": 1473,
+      "churned_count": 166,
+      "churn_rate_pct": 11.27,
+      "avg_monthly_charges": 65.05,
+      "monthly_revenue_lost": 14118.45
+    },
+    {
+      "Contract": "Two year",
+      "customer_count": 1695,
+      "churned_count": 48,
+      "churn_rate_pct": 2.83,
+      "avg_monthly_charges": 60.77,
+      "monthly_revenue_lost": 4165.3
+    }
+  ],
+  "02_churn_by_contract_payment_charges_q2": [
+    {
+      "PaymentMethod": "Electronic check",
+      "customer_count": 2365,
+      "churned_count": 1071,
+      "churn_rate_pct": 45.29,
+      "avg_tenure_months": 25.17
+    },
+    {
+      "PaymentMethod": "Mailed check",
+      "customer_count": 1612,
+      "churned_count": 308,
+      "churn_rate_pct": 19.11,
+      "avg_tenure_months": 21.83
+    },
+    {
+      "PaymentMethod": "Bank transfer (automatic)",
+      "customer_count": 1544,
+      "churned_count": 258,
+      "churn_rate_pct": 16.71,
+      "avg_tenure_months": 43.66
+    },
+    {
+      "PaymentMethod": "Credit card (automatic)",
+      "customer_count": 1522,
+      "churned_count": 232,
+      "churn_rate_pct": 15.24,
+      "avg_tenure_months": 43.27
+    }
+  ],
+  "02_churn_by_contract_payment_charges_q3": [
+    {
+      "charge_tier": "1. Low (<$35)",
+      "customer_count": 1731,
+      "churned_count": 188,
+      "churn_rate_pct": 10.86,
+      "avg_monthly_charges": 22.0
+    },
+    {
+      "charge_tier": "2. Medium ($35-$69.99)",
+      "customer_count": 1721,
+      "churned_count": 407,
+      "churn_rate_pct": 23.65,
+      "avg_monthly_charges": 54.72
+    },
+    {
+      "charge_tier": "3. High ($70-$94.99)",
+      "customer_count": 2283,
+      "churned_count": 852,
+      "churn_rate_pct": 37.32,
+      "avg_monthly_charges": 82.38
+    },
+    {
+      "charge_tier": "4. Very High ($95+)",
+      "customer_count": 1308,
+      "churned_count": 422,
+      "churn_rate_pct": 32.26,
+      "avg_monthly_charges": 103.81
+    }
+  ],
+  "02_churn_by_contract_payment_charges_q4": [
+    {
+      "InternetService": "DSL",
+      "TechSupport": "No",
+      "customer_count": 1243,
+      "churned_count": 345,
+      "churn_rate_pct": 27.76
+    },
+    {
+      "InternetService": "DSL",
+      "TechSupport": "Yes",
+      "customer_count": 1178,
+      "churned_count": 114,
+      "churn_rate_pct": 9.68
+    },
+    {
+      "InternetService": "Fiber optic",
+      "TechSupport": "No",
+      "customer_count": 2230,
+      "churned_count": 1101,
+      "churn_rate_pct": 49.37
+    },
+    {
+      "InternetService": "Fiber optic",
+      "TechSupport": "Yes",
+      "customer_count": 866,
+      "churned_count": 196,
+      "churn_rate_pct": 22.63
+    },
+    {
+      "InternetService": "No",
+      "TechSupport": "No internet service",
+      "customer_count": 1526,
+      "churned_count": 113,
+      "churn_rate_pct": 7.4
+    }
+  ],
+  "03_tenure_and_window_analysis_q1": [
+    {
+      "tenure_band": "01. 0-6 Months",
+      "customer_count": 1481,
+      "churned_count": 784,
+      "churn_rate_pct": 52.94,
+      "share_of_total_churn_pct": 41.95,
+      "cumulative_churned_customers": 784,
+      "churned_mrr": 49896.1,
+      "churn_risk_rank": 1
+    },
+    {
+      "tenure_band": "02. 7-12 Months",
+      "customer_count": 705,
+      "churned_count": 253,
+      "churn_rate_pct": 35.89,
+      "share_of_total_churn_pct": 13.54,
+      "cumulative_churned_customers": 1037,
+      "churned_mrr": 19058.15,
+      "churn_risk_rank": 2
+    },
+    {
+      "tenure_band": "03. 13-24 Months",
+      "customer_count": 1024,
+      "churned_count": 294,
+      "churn_rate_pct": 28.71,
+      "share_of_total_churn_pct": 15.73,
+      "cumulative_churned_customers": 1331,
+      "churned_mrr": 23081.65,
+      "churn_risk_rank": 3
+    },
+    {
+      "tenure_band": "04. 25-48 Months",
+      "customer_count": 1594,
+      "churned_count": 325,
+      "churn_rate_pct": 20.39,
+      "share_of_total_churn_pct": 17.39,
+      "cumulative_churned_customers": 1656,
+      "churned_mrr": 27462.5,
+      "churn_risk_rank": 4
+    },
+    {
+      "tenure_band": "05. 49-72 Months",
+      "customer_count": 2239,
+      "churned_count": 213,
+      "churn_rate_pct": 9.51,
+      "share_of_total_churn_pct": 11.4,
+      "cumulative_churned_customers": 1869,
+      "churned_mrr": 19632.45,
+      "churn_risk_rank": 5
+    }
+  ],
+  "04_customer_segmentation_q1": [
+    {
+      "risk_segment": "Critical Risk: New Fiber M2M (<=12m)",
+      "customer_count": 916,
+      "pct_of_base": 13.01,
+      "churned_count": 643,
+      "churn_rate_pct": 70.2,
+      "pct_of_all_churn": 34.4,
+      "avg_monthly_charges": 82.08,
+      "total_mrr": 75183.15,
+      "churned_mrr": 53178.3,
+      "risk_rank": 1
+    },
+    {
+      "risk_segment": "High Risk: New Non-Fiber M2M (<=12m)",
+      "customer_count": 1078,
+      "pct_of_base": 15.31,
+      "churned_count": 381,
+      "churn_rate_pct": 35.34,
+      "pct_of_all_churn": 20.39,
+      "avg_monthly_charges": 37.94,
+      "total_mrr": 40903.35,
+      "churned_mrr": 15123.15,
+      "risk_rank": 2
+    },
+    {
+      "risk_segment": "Elevated Risk: Tenured M2M (>12m)",
+      "customer_count": 1881,
+      "pct_of_base": 26.71,
+      "churned_count": 631,
+      "churn_rate_pct": 33.55,
+      "pct_of_all_churn": 33.76,
+      "avg_monthly_charges": 75.07,
+      "total_mrr": 141207.65,
+      "churned_mrr": 52545.65,
+      "risk_rank": 3
+    },
+    {
+      "risk_segment": "Low Risk: Loyal Long-Term Contract",
+      "customer_count": 2689,
+      "pct_of_base": 38.18,
+      "churned_count": 185,
+      "churn_rate_pct": 6.88,
+      "pct_of_all_churn": 9.9,
+      "avg_monthly_charges": 67.14,
+      "total_mrr": 180530.5,
+      "churned_mrr": 16529.6,
+      "risk_rank": 4
+    },
+    {
+      "risk_segment": "Moderate/Low Risk: Early Contract",
+      "customer_count": 479,
+      "pct_of_base": 6.8,
+      "churned_count": 29,
+      "churn_rate_pct": 6.05,
+      "pct_of_all_churn": 1.55,
+      "avg_monthly_charges": 38.19,
+      "total_mrr": 18291.95,
+      "churned_mrr": 1754.15,
+      "risk_rank": 5
+    }
+  ]
+}
